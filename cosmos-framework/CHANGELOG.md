@@ -10,6 +10,14 @@ Project files are never changed by an upgrade (`INIT.md`, section 1).
 
 ---
 
+## Unreleased
+
+- **Reply ids.** Every reply to the owner opens with an id: `R` and the date and time it was
+  written, in UTC, as in **R2026-03-04T14:10:05Z**. Point 3 of it is **R2026-03-04T14:10:05Z.3**, so
+  the owner can answer any reply, or any part of one, by name, even with several sessions running
+  (`WORKING-RULES.md`, section 3). A reply calls an open point "open point 24", never a bare number.
+  No project file needs changing.
+
 ## 0.1.0 -- first version
 
 - The start-up sequence (`INIT.md`), working rules, keywords, roles, the pipeline from idea to

@@ -26,6 +26,10 @@ decisions and plans, and built only when you say so.
 - **A clear view of what is waiting on you.** Every question an agent needs you to answer goes in one
   numbered list, and every reply ends with what was settled, what is ready to build, and what is
   still open.
+- **Answer any reply by name.** Every reply opens with an id -- `R` and the date and time it was
+  written, such as **R2026-03-04T14:10:05Z** -- and its points are numbered, so
+  "R2026-03-04T14:10:05Z.3: yes" answers point 3 of that reply. With several agents running, and
+  newer replies in between, your answer still reaches the right one.
 - **Several agents at once, safely.** Agents take a lock before writing, so they never overwrite
   each other. If one stops part-way through a build, the written plan shows where it got to, so the
   build can be picked up again.

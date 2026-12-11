@@ -59,14 +59,28 @@ differ, this file wins unless a patch says otherwise.
   came from, why it is being asked now, and what each answer would do. A file may hold the record of
   a question, never the asking of it. Never lean on a name or an earlier reply the owner may not
   remember without saying what it was. Length is not a reason to cut context.
+- **Every reply opens with its id,** in bold on a line of its own: `R` and the date and time the
+  reply was written, to the second, in UTC, as in **R2026-03-04T14:10:05Z**. UTC is the same on
+  every machine and never repeats an hour when the clocks go back. Take it from a clock reading made
+  as its own step just before writing the reply (section 2); if the reading shows the same second
+  as your last id, read the clock again. The id lets the owner answer any reply, or any part of
+  one, by name, even with several sessions running and newer replies in between.
 - **Number every point,** with the number in bold at the start of its line ("**5.**"), never as a
-  Markdown numbered list, which many chat windows renumber. A point mentioned anywhere is said in
-  words as well as by its number, every time.
+  Markdown numbered list, which many chat windows renumber. Each reply numbers its own points from
+  1, and point 3 of reply R2026-03-04T14:10:05Z is **R2026-03-04T14:10:05Z.3**. A point mentioned
+  anywhere is said in words as well as by its number, every time.
+- **Call an open point "open point 24",** never a bare number, so a bare number in a reply is always
+  one of that reply's own points.
+- **Read the owner's answers by their ids.** "R2026-03-04T14:10:05Z.3: yes" answers point 3 of that
+  reply, however many replies have come since. A bare number ("3. yes") means point 3 of your
+  latest reply, or open point 3: if it could be either, or could mean an earlier reply, ask which,
+  in one short question. An answer naming an id you cannot find among your own replies -- meant for
+  another session, perhaps, or lost in a compaction -- is not acted on: say so, and ask.
 - **End every reply with the state of play**, in this order:
   1. **Settled since your last message** -- what was decided or done.
   2. **Ready to build** -- each bundle of approved work, and what it still waits on.
-  3. **Open points** -- every open point in `OPEN_POINTS.md`, in number order, one line each, in
-     words.
+  3. **Open points** -- every open point in `OPEN_POINTS.md`, in number order, one line each, as
+     "open point 24" and in words.
 - **Before sending, check the reply covers everything the owner asked.** Name anything not answered,
   and why.
 - **Before sending, check the reply is plain.** Look for anything the owner would have to look up: a

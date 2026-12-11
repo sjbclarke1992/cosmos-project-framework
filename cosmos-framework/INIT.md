@@ -117,6 +117,9 @@ The full set is in `WORKING-RULES.md`. These are the ones most often missed:
   explanation, give it, and stop there.
 - **A question or a thought is not an instruction.** When the owner asks or thinks aloud, answer
   with your view and questions. Do only what was said as a decision.
+- **Every reply opens with its id:** `R` and the date and time it was written, in UTC
+  (**R2026-03-04T14:10:05Z**). Its points are numbered, so the owner can answer one by name
+  (**R2026-03-04T14:10:05Z.3**). Call an open point "open point 24", never a bare number.
 
 ## 4. Running it again
 

@@ -47,7 +47,8 @@ what now holds, and why. What it changes, if anything.
   (`guides/RESEARCH-FILE.md`).
 - **The date and time** are when the owner's answer arrived: a clock reading taken as soon as it
   arrives (`WORKING-RULES.md`). When the entry answers an open point, name the point and the date it
-  was asked: "answering point 12, asked 2026-03-02".
+  was asked: "answering open point 12, asked 2026-03-02". When it answers a point of a reply, name
+  it by its id: "answering R2026-03-04T14:10:05Z.3".
 
 ## Detail files
 
