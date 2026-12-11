@@ -1,0 +1,5 @@
+# Left out of the ZIP that GitHub builds: they describe Cosmos, not the project made from it.
+# A copy of the licence travels in cosmos-framework/.
+README.md export-ignore
+LICENSE export-ignore
+.gitattributes export-ignore

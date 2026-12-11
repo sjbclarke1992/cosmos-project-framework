@@ -1,0 +1,16 @@
+# One case per line: fixture | identity passed as --me (empty for none) | expected exit code.
+# Each runner also runs every case with the fixture converted to Windows line endings.
+released.md||0
+released.md|Claude Code - pricing page|0
+released-bare.md||0
+held-by-other.md||1
+held-by-other.md|Claude Code - pricing page|1
+held-by-me.md|Claude Code - pricing page|0
+held-by-me.md||1
+held-by-me.md|claude code - pricing page|1
+held-by-me.md|Claude Code|1
+held-waiting.md|Claude Code - pricing page|1
+held-notes-say-free.md||1
+no-primary-block.md||1
+primary-names-nobody.md||1
+does-not-exist.md||1

@@ -1,0 +1,2 @@
+# Bash scripts must keep Unix line endings on every machine (KNOWN-ISSUES.md).
+*.sh text eol=lf
