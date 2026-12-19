@@ -50,8 +50,8 @@ needs. If you want an agent to just get on with things unchecked, Cosmos will fe
 
 ### 1. Set it up
 
-Download the ZIP from this page (**Code**, then **Download ZIP**) and unzip it where your project
-will live.
+Download the ZIP from this page (under **Releases**, open the latest one, then **Source code (zip)**)
+and unzip it where your project will live.
 
 Open the folder with your agent and start talking. In the first session it sees the project is not
 set up yet and asks a few questions -- what the project is, which files are its product, who
@@ -151,8 +151,8 @@ guide, so you and your agents always know how to keep it.
 
 ## Upgrading
 
-Download the new ZIP and replace your `cosmos-framework/` folder with the one inside it. Nothing
-else changes: your settings, working files and patches are never overwritten, and any file a new
+Download the latest release's ZIP (under **Releases**) and replace your `cosmos-framework/`
+folder with the one inside it. Nothing else changes: your settings, working files and patches are never overwritten, and any file a new
 version adds is created at the next session. What changed in each version is in
 [`cosmos-framework/CHANGELOG.md`](cosmos-framework/CHANGELOG.md). At its next start, the agent checks the framework's files against the release's
 fingerprints, tells you if any were edited by hand, and offers to turn the edit into a patch. It
