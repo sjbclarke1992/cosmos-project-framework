@@ -25,7 +25,7 @@ exists.
 
 **Assume the person knows nothing about this framework**, or has forgotten it since their last
 project. Every question explains itself: why it is asked, what the answer changes, and an example.
-Use the wording below, or your own words that do the same. Ask in one message, as plain numbered
+Use the wording below, or your own words that do the same. Ask in one message, as plain lettered
 text. Leave out a question whose "Ask only if" does not hold.
 
 Open with:
@@ -34,7 +34,7 @@ Open with:
 > as briefly as you like. Anything you skip gets the default, and you can change any answer later
 > just by telling me.
 
-**1. What are you making?**
+**a. What are you making?**
 
 > Tell me in a few sentences what this project is: what you are making, who it is for, and why. For
 > example, "a fantasy novel for young adults", or "a booking app for a dog-grooming business". I keep
@@ -43,12 +43,12 @@ Open with:
 
 No default: if it is skipped, ask again before going on.
 
-**2. Who has the final say?**
+**b. Who has the final say?**
 
 > Who decides what gets done, and approves changes? Usually that is you. If others share it, name
 > them. *Default: you.*
 
-**3. Which files are the work itself?**
+**c. Which files are the work itself?**
 
 Before asking, look at the folder and work out what is probably the work -- a `src/` folder, a
 `chapters/` folder, a spreadsheet -- so the question can be a yes or no.
@@ -60,7 +60,7 @@ Before asking, look at the folder and work out what is probably the work -- a `s
 > published dataset -- tell me that too. *Default: everything outside my notes and the README is the work, and
 > nothing is off limits.*
 
-**4. Optional extras.**
+**d. Optional extras.**
 
 > There are two optional extras. Each does one job; switch on any that sound useful:
 >
@@ -71,13 +71,13 @@ Before asking, look at the folder and work out what is probably the work -- a `s
 >
 > *Default: none. You can switch any of them on later.*
 
-**5. How do you like to work?**
+**e. How do you like to work?**
 
 > Anything about how you would like me to work with you? For example: short replies or full
 > explanations; British or American spelling; how often to check in during long tasks. *Default:
 > nothing special -- tell me whenever something comes up.*
 
-**6. Keeping every version.** Ask only if the folder is not already a git repository, and git is
+**f. Keeping every version.** Ask only if the folder is not already a git repository, and git is
 installed. For a person who has mentioned git or works on software, the short form is enough: "Shall
 I start a git repository here?" Otherwise:
 
@@ -85,14 +85,14 @@ I start a git repository here?" Otherwise:
 > uses a free tool called git, which is already on this computer. You never need to use it yourself.
 > *Default: yes.*
 
-**7. Sharing.**
+**g. Sharing.**
 
 > Will you share this project publicly, for example on GitHub? If so, I will write a short front
 > page (a README) that tells visitors what it is, and you can choose a licence, which tells others
 > what they may do with your work. If it stays private, neither is needed. *Default: private, so
 > neither.*
 
-**8. A safety catch.** Ask only if the tool you are running in has permission settings you can
+**h. A safety catch.** Ask only if the tool you are running in has permission settings you can
 write for this project -- Claude Code does, in `.claude/settings.json`.
 
 > Two things I might do are hard to undo: sending your work to an online copy, such as GitHub (a
@@ -110,19 +110,19 @@ states one ("always use British spelling in the chapters"), it is noted in `CONV
 On the answers, under the lock (`COORDINATION.md`; create `docs/project/work/ACTIVE_WORK.md` from its
 guide first). **Skip any file that already exists, and say which.**
 
-1. `docs/project/settings/PROJECT.md` -- from `guides/PROJECT.md`, with answers 1 to 4 filled in.
+1. `docs/project/settings/PROJECT.md` -- from `guides/PROJECT.md`, with answers a to d filled in.
    Roles stay at the default: every agent plans, and builds only on `ACTION` (`ROLES.md`).
-2. `docs/project/settings/PREFERENCES.md` -- from `guides/PREFERENCES.md`, with answer 5.
+2. `docs/project/settings/PREFERENCES.md` -- from `guides/PREFERENCES.md`, with answer e.
 3. `docs/project/settings/CONVENTIONS.md` -- from `guides/CONVENTIONS.md`, as its starting text.
 4. **Every other file whose guide says it is created at start** -- each from its guide's starting
    text, exactly, as INIT does.
 5. **The first decision,** in `docs/project/work/DECISIONS.md`: "1. The project is set up", with the
    date from a clock reading, the owner's name, and the answers in brief.
-6. **README and licence,** only if the project will be shared (answer 7), at the project's root.
+6. **README and licence,** only if the project will be shared (answer g), at the project's root.
    The README says what the project is, and that it runs on this framework, starting at `AGENTS.md`.
-7. **Git,** if the answer to 6 was yes: start the repository. The first commit only on the owner's
+7. **Git,** if the answer to f was yes: start the repository. The first commit only on the owner's
    word; never push.
-8. **The safety catch,** if the answer to 8 was yes: rules in the tool's project settings that make
+8. **The safety catch,** if the answer to h was yes: rules in the tool's project settings that make
    it ask the owner before any push and before deleting a folder with everything in it. Ask, never
    refuse: when a folder does need deleting, the owner says yes. If the settings file exists, add
    the rules to it; never remove or change what is already there. Check the tool's own documentation

@@ -53,7 +53,7 @@ differ, this file wins unless a patch says otherwise.
   how (`RESEARCH.md` when it is research). The owner decides what they want, what comes first and
   what risk to accept; they are never asked to settle a fact. If a fact truly cannot be found, say
   so, and ask the owner only what to do without it.
-- **Ask questions as plain numbered text** in the message. If a tool's question form is used and
+- **Ask questions as plain lettered text** in the message. If a tool's question form is used and
   comes back rejected or empty, that is not a "no": ask again in plain text.
 - **Every question carries its whole context in the message itself:** what the thing is, where it
   came from, why it is being asked now, and what each answer would do. A file may hold the record of
@@ -65,22 +65,26 @@ differ, this file wins unless a patch says otherwise.
   as its own step just before writing the reply (section 2); if the reading shows the same second
   as your last id, read the clock again. The id lets the owner answer any reply, or any part of
   one, by name, even with several sessions running and newer replies in between.
-- **Number every point,** with the number in bold at the start of its line ("**5.**"), never as a
-  Markdown numbered list, which many chat windows renumber. Each reply numbers its own points from
-  1, and point 3 of reply R2026-03-04T14:10:05Z is **R2026-03-04T14:10:05Z.3**. A point mentioned
-  anywhere is said in words as well as by its number, every time.
-- **Call an open point "open point 24",** never a bare number, so a bare number in a reply is always
-  one of that reply's own points.
-- **Read the owner's answers by their ids.** "R2026-03-04T14:10:05Z.3: yes" answers point 3 of that
-  reply, however many replies have come since. A bare number ("3. yes") means point 3 of your
-  latest reply, or open point 3: if it could be either, or could mean an earlier reply, ask which,
-  in one short question. An answer naming an id you cannot find among your own replies -- meant for
-  another session, perhaps, or lost in a compaction -- is not acted on: say so, and ask.
+- **Letter every point,** with the letter in bold at the start of its line ("**c.**"), never as a
+  Markdown list, which many chat windows renumber. Each reply letters its own points from a (after z
+  comes aa), and point c of reply R2026-03-04T14:10:05Z is **R2026-03-04T14:10:05Z.c**. A point
+  mentioned anywhere is said in words as well as by its letter, every time.
+- **In a reply, call an open point by its number alone,** and in words: "**24**, which payment
+  provider to use". A bare number in a reply is always an open point, so any other numbered thing
+  keeps its name in front: "decision 24". This is for replies. The project's files keep writing
+  "open point 24", because numbers there sit beside the numbers of decisions and proposals.
+- **Read the owner's answers by their ids.** "R2026-03-04T14:10:05Z.c: yes" answers point c of that
+  reply, however many replies have come since. A bare number ("24: yes", "7.b: no") always means an
+  open point. A bare letter ("c: yes") means point c of your latest reply; if it could mean an
+  earlier reply, ask which, in one short question. An id that ends in a number is from before this
+  rule, and means that numbered point of that reply. An answer naming an id you cannot find among
+  your own replies -- meant for another session, perhaps, or lost in a compaction -- is not acted on:
+  say so, and ask.
 - **End every reply with the state of play**, in this order:
   1. **Settled since your last message** -- what was decided or done.
   2. **Ready to build** -- each bundle of approved work, and what it still waits on.
   3. **Open points** -- every open point in `OPEN_POINTS.md`, in number order, one line each, as
-     "open point 24" and in words.
+     "24" and in words.
 - **Before sending, check the reply covers everything the owner asked.** Name anything not answered,
   and why.
 - **Before sending, check the reply is plain.** Look for anything the owner would have to look up: a

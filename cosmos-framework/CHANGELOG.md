@@ -10,6 +10,23 @@ Project files are never changed by an upgrade (`INIT.md`, section 1).
 
 ---
 
+## 1.1.0 -- lettered points, and a complete ZIP
+
+- **A reply's own points are lettered, not numbered.** Point c of a reply is
+  **R2026-03-04T14:10:05Z.c**, so "c: yes" answers a point of the latest reply and "24: yes" always
+  answers an open point. The setup questions are lettered too (`WORKING-RULES.md`, section 3;
+  `INIT.md`, section 3; `SETUP.md`; `guides/DECISIONS.md`).
+- **Replies call an open point by its number alone,** and in words: "**24**, which payment provider to
+  use". The project's files keep writing "open point 24" (`WORKING-RULES.md`, section 3; `INIT.md`,
+  section 3).
+- **Fixed: the 1.0.0 ZIP left out six framework files** -- `README.md`, `LICENSE` and
+  `.gitattributes` in `cosmos-framework/`, and the `README.md` in each of `guides/`, `modules/` and
+  `tools/` -- so the start check reported them missing. Replacing `cosmos-framework/` whole, as every
+  upgrade does, puts them back.
+- **Project files to look at:** none has to change. Ids already written with a number, such as
+  "R2026-03-04T14:10:05Z.3", stay as they are. If the project has patches to `WORKING-RULES.md` or
+  `INIT.md` for these rules, retire them (`guides/PATCHES.md`).
+
 ## 1.0.0 -- first version
 
 - The start-up sequence (`INIT.md`), working rules, keywords, roles, the pipeline from idea to
